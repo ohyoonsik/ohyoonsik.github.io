@@ -22,3 +22,17 @@ DL01
 29P 파라미터 갯수가 몇개인지 계산 하기 
 43P 3개 항목의 상관관계 이해하는지 
 60~62P ?
+
+final test
+
+Situational Awareness Technology
+p14-17 - 14p그림을 이해해야함, 울트라 소닉의 장단점, 카메라 장단점 등등
+		17p의 표를 다 비워두고 키워드를 작성해야함 (번역본) 장단점 2개정도 14-16의 표 해석 참고
+DL05_InstanceSegmentation
+p9 - 트랜스포즈 컨볼루션을 계산하시오(계산법 알아야함)
+    표를 참조해서 공부 숫자는 바꾸고 크기는 같게 냄
+DL07_FaceNet 
+p.15 - 3가지 항목을 설명, Face identification, Face verification, Face detection
+NLP07_Attention
+p2-4 - 어텐션의 개념이 어디서 나왔는지, 음성녹음 참조 2가지 
+p5, 8, 9 - 9p의 그림을 보여주고 설명하라 
